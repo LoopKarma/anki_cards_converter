@@ -1,0 +1,43 @@
+{
+  "name": "Spanish Vocabulary",
+  "tags": ["language", "spanish"],
+  "fields": [
+    {"name": "Front", "type": "text", "lang": "en-US", "sides": "10"},
+    {"name": "Back", "type": "text", "lang": "es-ES", "sides": "01"},
+    {"name": "Example", "type": "markdown", "sides": "01"}
+  ],
+  "cards": [
+    {
+      "tags": ["verbs"],
+      "values": {
+        "Front": "to eat",
+        "Back": "comer",
+        "Example": "**Yo como** una manzana."
+      }
+    },
+    {
+      "tags": ["verbs"],
+      "values": {
+        "Front": "to drink",
+        "Back": "beber",
+        "Example": "**Yo bebo** agua."
+      }
+    },
+    {
+      "tags": ["nouns"],
+      "values": {
+        "Front": "house",
+        "Back": "casa",
+        "Example": "La **casa** es grande."
+      }
+    },
+    {
+      "tags": ["nouns"],
+      "values": {
+        "Front": "book",
+        "Back": "libro",
+        "Example": "El **libro** es interesante."
+      }
+    }
+  ]
+}

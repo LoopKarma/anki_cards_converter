@@ -1,0 +1,39 @@
+{
+  "name": "Programming Concepts",
+  "tags": ["programming", "python"],
+  "fields": [
+    {"name": "Question", "type": "text", "lang": "en-US", "sides": "10"},
+    {"name": "Answer", "type": "rich-text", "lang": "en-US", "sides": "01"},
+    {"name": "Code", "type": "code", "lang": "python", "sides": "01"},
+    {"name": "Complexity", "type": "tex", "sides": "01"}
+  ],
+  "cards": [
+    {
+      "tags": ["basics"],
+      "values": {
+        "Question": "What is a list comprehension?",
+        "Answer": "A <b>concise</b> way to create lists in Python",
+        "Code": "squares = [x**2 for x in range(10)]",
+        "Complexity": "O(n)"
+      }
+    },
+    {
+      "tags": ["basics"],
+      "values": {
+        "Question": "What is a dictionary?",
+        "Answer": "A <b>key-value</b> data structure",
+        "Code": "d = {'name': 'Alice', 'age': 30}",
+        "Complexity": "O(1)"
+      }
+    },
+    {
+      "tags": ["advanced"],
+      "values": {
+        "Question": "What is a generator?",
+        "Answer": "A function that <i>yields</i> values lazily",
+        "Code": "def gen():\n    yield 1\n    yield 2",
+        "Complexity": "O(1) space"
+      }
+    }
+  ]
+}
