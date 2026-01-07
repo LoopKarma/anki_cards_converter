@@ -1,0 +1,1792 @@
+{
+  "name": "German Irregular Verbs",
+  "fields": [
+    { "name": "Infinitive", "type": "text", "lang": "de-DE", "sides": "10" },
+    { "name": "Präsens", "type": "text", "lang": "de-DE", "sides": "01" },
+    { "name": "Perfekt", "type": "text", "lang": "de-DE", "sides": "01" },
+    { "name": "Translation", "type": "text", "lang": "en-US", "sides": "01" },
+    { "name": "Example", "type": "text", "lang": "de-DE", "sides": "01" }
+  ],
+  "cards": [
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "anfangen",
+        "Präsens": "fängt an",
+        "Perfekt": "hat angefangen",
+        "Translation": "to start",
+        "Example": "Er fängt an."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "anbieten",
+        "Präsens": "bietet an",
+        "Perfekt": "hat angeboten",
+        "Translation": "to offer",
+        "Example": "Er bietet Hilfe an."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "ankommen",
+        "Präsens": "kommt an",
+        "Perfekt": "ist angekommen",
+        "Translation": "to arrive",
+        "Example": "Er kommt an."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "anziehen",
+        "Präsens": "zieht an",
+        "Perfekt": "hat angezogen",
+        "Translation": "to put on (clothes)",
+        "Example": "Er zieht eine Jacke an."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "ausziehen",
+        "Präsens": "zieht aus",
+        "Perfekt": "ist ausgezogen",
+        "Translation": "to move out",
+        "Example": "Er zieht aus."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "backen",
+        "Präsens": "bäckt",
+        "Perfekt": "hat gebacken",
+        "Translation": "to bake",
+        "Example": "Er bäckt Brot."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "befehlen",
+        "Präsens": "befiehlt",
+        "Perfekt": "hat befohlen",
+        "Translation": "to command",
+        "Example": "Er befiehlt Ruhe."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "beginnen",
+        "Präsens": "beginnt",
+        "Perfekt": "hat begonnen",
+        "Translation": "to begin",
+        "Example": "Der Kurs beginnt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "beißen",
+        "Präsens": "beißt",
+        "Perfekt": "hat gebissen",
+        "Translation": "to bite",
+        "Example": "Der Hund beißt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "bergen",
+        "Präsens": "birgt",
+        "Perfekt": "hat geborgen",
+        "Translation": "to rescue",
+        "Example": "Die Feuerwehr birgt einen Menschen."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "bersten",
+        "Präsens": "birst",
+        "Perfekt": "ist geborsten",
+        "Translation": "to burst",
+        "Example": "Der Ballon birst."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "sich bewerben",
+        "Präsens": "bewirbt sich",
+        "Perfekt": "hat sich beworben",
+        "Translation": "to apply",
+        "Example": "Er bewirbt sich."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "bewegen",
+        "Präsens": "bewegt",
+        "Perfekt": "hat bewegt",
+        "Translation": "to move",
+        "Example": "Er bewegt den Arm."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "biegen",
+        "Präsens": "biegt",
+        "Perfekt": "hat gebogen",
+        "Translation": "to bend / to turn",
+        "Example": "Er biegt links ab."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "bieten",
+        "Präsens": "bietet",
+        "Perfekt": "hat geboten",
+        "Translation": "to offer",
+        "Example": "Er bietet eine Lösung."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "binden",
+        "Präsens": "bindet",
+        "Perfekt": "hat gebunden",
+        "Translation": "to bind / to tie",
+        "Example": "Er bindet die Schuhe."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "bitten",
+        "Präsens": "bittet",
+        "Perfekt": "hat gebeten",
+        "Translation": "to request / to ask",
+        "Example": "Er bittet um Hilfe."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "blasen",
+        "Präsens": "bläst",
+        "Perfekt": "hat geblasen",
+        "Translation": "to blow",
+        "Example": "Der Wind bläst."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "bleiben",
+        "Präsens": "bleibt",
+        "Perfekt": "ist geblieben",
+        "Translation": "to remain / to stay",
+        "Example": "Er bleibt hier."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "braten",
+        "Präsens": "brät",
+        "Perfekt": "hat gebraten",
+        "Translation": "to fry",
+        "Example": "Er brät Fleisch."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "brechen",
+        "Präsens": "bricht",
+        "Perfekt": "hat gebrochen",
+        "Translation": "to break",
+        "Example": "Er bricht den Stock."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "brennen",
+        "Präsens": "brennt",
+        "Perfekt": "hat gebrannt",
+        "Translation": "to burn",
+        "Example": "Das Licht brennt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "bringen",
+        "Präsens": "bringt",
+        "Perfekt": "hat gebracht",
+        "Translation": "to bring",
+        "Example": "Er bringt Kaffee."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "denken",
+        "Präsens": "denkt",
+        "Perfekt": "hat gedacht",
+        "Translation": "to think",
+        "Example": "Er denkt nach."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "dreschen",
+        "Präsens": "drischt",
+        "Perfekt": "hat gedroschen",
+        "Translation": "to thrash",
+        "Example": "Er drischt Korn."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "dringen",
+        "Präsens": "dringt",
+        "Perfekt": "ist gedrungen",
+        "Translation": "to get through",
+        "Example": "Wasser dringt ein."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "dürfen",
+        "Präsens": "darf",
+        "Perfekt": "hat gedurft",
+        "Translation": "to be allowed (may)",
+        "Example": "Er darf gehen."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "einladen",
+        "Präsens": "lädt ein",
+        "Perfekt": "hat eingeladen",
+        "Translation": "to invite",
+        "Example": "Er lädt Freunde ein."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "empfehlen",
+        "Präsens": "empfiehlt",
+        "Perfekt": "hat empfohlen",
+        "Translation": "to recommend",
+        "Example": "Er empfiehlt ein Buch."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "erklimmen",
+        "Präsens": "erklimmt",
+        "Perfekt": "hat erklommen",
+        "Translation": "to climb",
+        "Example": "Er erklimmt den Berg."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "erlöschen",
+        "Präsens": "erlischt",
+        "Perfekt": "ist erloschen",
+        "Translation": "to expire / go out",
+        "Example": "Das Feuer erlischt."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "erschrecken",
+        "Präsens": "erschrickt",
+        "Perfekt": "ist erschrocken",
+        "Translation": "to be startled",
+        "Example": "Er erschrickt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "essen",
+        "Präsens": "isst",
+        "Perfekt": "hat gegessen",
+        "Translation": "to eat",
+        "Example": "Er isst."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "erwägen",
+        "Präsens": "erwägt",
+        "Perfekt": "hat erwogen",
+        "Translation": "to consider",
+        "Example": "Er erwägt den Plan."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "fahren",
+        "Präsens": "fährt",
+        "Perfekt": "ist gefahren",
+        "Translation": "to drive / to travel",
+        "Example": "Er fährt nach Hause."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "fallen",
+        "Präsens": "fällt",
+        "Perfekt": "ist gefallen",
+        "Translation": "to fall",
+        "Example": "Er fällt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "fangen",
+        "Präsens": "fängt",
+        "Perfekt": "hat gefangen",
+        "Translation": "to catch",
+        "Example": "Er fängt den Ball."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "fechten",
+        "Präsens": "ficht",
+        "Perfekt": "hat gefochten",
+        "Translation": "to fence",
+        "Example": "Er ficht."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "finden",
+        "Präsens": "findet",
+        "Perfekt": "hat gefunden",
+        "Translation": "to find",
+        "Example": "Er findet den Schlüssel."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "fliegen",
+        "Präsens": "fliegt",
+        "Perfekt": "ist geflogen",
+        "Translation": "to fly",
+        "Example": "Er fliegt nach Berlin."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "fliehen",
+        "Präsens": "flieht",
+        "Perfekt": "ist geflohen",
+        "Translation": "to flee",
+        "Example": "Er flieht."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "fließen",
+        "Präsens": "fließt",
+        "Perfekt": "ist geflossen",
+        "Translation": "to flow",
+        "Example": "Das Wasser fließt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "fressen",
+        "Präsens": "frisst",
+        "Perfekt": "hat gefressen",
+        "Translation": "to devour (animals)",
+        "Example": "Der Hund frisst."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "frieren",
+        "Präsens": "friert",
+        "Perfekt": "hat gefroren",
+        "Translation": "to freeze / to be cold",
+        "Example": "Er friert."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "gären",
+        "Präsens": "gärt",
+        "Perfekt": "hat gegoren",
+        "Translation": "to ferment",
+        "Example": "Der Teig gärt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "gebären",
+        "Präsens": "gebiert",
+        "Perfekt": "hat geboren",
+        "Translation": "to give birth",
+        "Example": "Sie gebiert ein Kind."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "geben",
+        "Präsens": "gibt",
+        "Perfekt": "hat gegeben",
+        "Translation": "to give",
+        "Example": "Er gibt Geld."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "gedeihen",
+        "Präsens": "gedeiht",
+        "Perfekt": "ist gediehen",
+        "Translation": "to thrive",
+        "Example": "Die Pflanze gedeiht."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "gehen",
+        "Präsens": "geht",
+        "Perfekt": "ist gegangen",
+        "Translation": "to go",
+        "Example": "Er geht."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "gelingen",
+        "Präsens": "gelingt",
+        "Perfekt": "ist gelungen",
+        "Translation": "to succeed",
+        "Example": "Es gelingt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "gelten",
+        "Präsens": "gilt",
+        "Perfekt": "hat gegolten",
+        "Translation": "to apply / be valid",
+        "Example": "Das gilt."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "genesen",
+        "Präsens": "genest",
+        "Perfekt": "ist genesen",
+        "Translation": "to recover",
+        "Example": "Er genest."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "genießen",
+        "Präsens": "genießt",
+        "Perfekt": "hat genossen",
+        "Translation": "to enjoy",
+        "Example": "Er genießt den Kaffee."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "geschehen",
+        "Präsens": "geschieht",
+        "Perfekt": "ist geschehen",
+        "Translation": "to happen",
+        "Example": "Es geschieht."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "gewinnen",
+        "Präsens": "gewinnt",
+        "Perfekt": "hat gewonnen",
+        "Translation": "to win",
+        "Example": "Er gewinnt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "gießen",
+        "Präsens": "gießt",
+        "Perfekt": "hat gegossen",
+        "Translation": "to pour / to water",
+        "Example": "Er gießt Wasser."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "gleichen",
+        "Präsens": "gleicht",
+        "Perfekt": "hat geglichen",
+        "Translation": "to resemble",
+        "Example": "Er gleicht seinem Vater."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "gleiten",
+        "Präsens": "gleitet",
+        "Perfekt": "ist geglitten",
+        "Translation": "to glide / slip",
+        "Example": "Er gleitet."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "graben",
+        "Präsens": "gräbt",
+        "Perfekt": "hat gegraben",
+        "Translation": "to dig",
+        "Example": "Er gräbt ein Loch."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "greifen",
+        "Präsens": "greift",
+        "Perfekt": "hat gegriffen",
+        "Translation": "to grasp",
+        "Example": "Er greift zu."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "haben",
+        "Präsens": "hat",
+        "Perfekt": "hat gehabt",
+        "Translation": "to have",
+        "Example": "Er hat Zeit."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "halten",
+        "Präsens": "hält",
+        "Perfekt": "hat gehalten",
+        "Translation": "to hold; to stop",
+        "Example": "Er hält das Buch."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "hängen",
+        "Präsens": "hängt",
+        "Perfekt": "hat gehangen",
+        "Translation": "to hang",
+        "Example": "Das Bild hängt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "hauen",
+        "Präsens": "haut",
+        "Perfekt": "hat gehauen",
+        "Translation": "to hit",
+        "Example": "Er haut auf den Tisch."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "heben",
+        "Präsens": "hebt",
+        "Perfekt": "hat gehoben",
+        "Translation": "to lift",
+        "Example": "Er hebt die Kiste."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "heißen",
+        "Präsens": "heißt",
+        "Perfekt": "hat geheißen",
+        "Translation": "to be called",
+        "Example": "Er heißt Max."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "helfen",
+        "Präsens": "hilft",
+        "Perfekt": "hat geholfen",
+        "Translation": "to help",
+        "Example": "Er hilft."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "kennen",
+        "Präsens": "kennt",
+        "Perfekt": "hat gekannt",
+        "Translation": "to know (be familiar with)",
+        "Example": "Er kennt sie."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "klingen",
+        "Präsens": "klingt",
+        "Perfekt": "hat geklungen",
+        "Translation": "to sound; to ring",
+        "Example": "Das klingt gut."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "kneifen",
+        "Präsens": "kneift",
+        "Perfekt": "hat gekniffen",
+        "Translation": "to pinch",
+        "Example": "Er kneift."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "kommen",
+        "Präsens": "kommt",
+        "Perfekt": "ist gekommen",
+        "Translation": "to come",
+        "Example": "Er kommt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "können",
+        "Präsens": "kann",
+        "Perfekt": "hat gekonnt",
+        "Translation": "to be able (can)",
+        "Example": "Er kann kommen."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "kriechen",
+        "Präsens": "kriecht",
+        "Perfekt": "ist gekrochen",
+        "Translation": "to crawl",
+        "Example": "Das Baby kriecht."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "laden",
+        "Präsens": "lädt",
+        "Perfekt": "hat geladen",
+        "Translation": "to load",
+        "Example": "Er lädt das Auto."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "lassen",
+        "Präsens": "lässt",
+        "Perfekt": "hat gelassen",
+        "Translation": "to let / to leave",
+        "Example": "Er lässt es."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "laufen",
+        "Präsens": "läuft",
+        "Perfekt": "ist gelaufen",
+        "Translation": "to run / to walk",
+        "Example": "Er läuft."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "leiden",
+        "Präsens": "leidet",
+        "Perfekt": "hat gelitten",
+        "Translation": "to suffer",
+        "Example": "Er leidet."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "leihen",
+        "Präsens": "leiht",
+        "Perfekt": "hat geliehen",
+        "Translation": "to lend; to borrow",
+        "Example": "Er leiht Geld."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "lesen",
+        "Präsens": "liest",
+        "Perfekt": "hat gelesen",
+        "Translation": "to read",
+        "Example": "Er liest."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "liegen",
+        "Präsens": "liegt",
+        "Perfekt": "hat gelegen",
+        "Translation": "to lie (lie down)",
+        "Example": "Das Buch liegt hier."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "lügen",
+        "Präsens": "lügt",
+        "Perfekt": "hat gelogen",
+        "Translation": "to lie (tell a falsehood)",
+        "Example": "Er lügt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "meiden",
+        "Präsens": "meidet",
+        "Perfekt": "hat gemieden",
+        "Translation": "to avoid",
+        "Example": "Er meidet Stress."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "melken",
+        "Präsens": "melkt",
+        "Perfekt": "hat gemolken",
+        "Translation": "to milk",
+        "Example": "Er melkt die Kuh."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "messen",
+        "Präsens": "misst",
+        "Perfekt": "hat gemessen",
+        "Translation": "to measure",
+        "Example": "Er misst die Länge."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "misslingen",
+        "Präsens": "misslingt",
+        "Perfekt": "ist misslungen",
+        "Translation": "to fail",
+        "Example": "Es misslingt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "mögen",
+        "Präsens": "mag",
+        "Perfekt": "hat gemocht",
+        "Translation": "to like",
+        "Example": "Er mag Kaffee."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "müssen",
+        "Präsens": "muss",
+        "Perfekt": "hat gemusst",
+        "Translation": "to have to (must)",
+        "Example": "Er muss gehen."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "nehmen",
+        "Präsens": "nimmt",
+        "Perfekt": "hat genommen",
+        "Translation": "to take",
+        "Example": "Er nimmt den Bus."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "nennen",
+        "Präsens": "nennt",
+        "Perfekt": "hat genannt",
+        "Translation": "to call; to name",
+        "Example": "Er nennt ihn Tom."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "pfeifen",
+        "Präsens": "pfeift",
+        "Perfekt": "hat gepfiffen",
+        "Translation": "to whistle",
+        "Example": "Er pfeift."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "preisen",
+        "Präsens": "preist",
+        "Perfekt": "hat gepriesen",
+        "Translation": "to praise",
+        "Example": "Er preist die Arbeit."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "quellen",
+        "Präsens": "quillt",
+        "Perfekt": "ist gequollen",
+        "Translation": "to gush",
+        "Example": "Wasser quillt heraus."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "raten",
+        "Präsens": "rät",
+        "Perfekt": "hat geraten",
+        "Translation": "to guess; to advise",
+        "Example": "Er rät dir."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "reiben",
+        "Präsens": "reibt",
+        "Perfekt": "hat gerieben",
+        "Translation": "to rub",
+        "Example": "Er reibt die Hände."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "reißen",
+        "Präsens": "reißt",
+        "Perfekt": "hat gerissen",
+        "Translation": "to rip / tear",
+        "Example": "Er reißt das Papier."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "reiten",
+        "Präsens": "reitet",
+        "Perfekt": "ist geritten",
+        "Translation": "to ride",
+        "Example": "Er reitet."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "rennen",
+        "Präsens": "rennt",
+        "Perfekt": "ist gerannt",
+        "Translation": "to run / race",
+        "Example": "Er rennt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "riechen",
+        "Präsens": "riecht",
+        "Perfekt": "hat gerochen",
+        "Translation": "to smell",
+        "Example": "Es riecht gut."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "ringen",
+        "Präsens": "ringt",
+        "Perfekt": "hat gerungen",
+        "Translation": "to struggle",
+        "Example": "Er ringt um Worte."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "rinnen",
+        "Präsens": "rinnt",
+        "Perfekt": "ist geronnen",
+        "Translation": "to trickle",
+        "Example": "Wasser rinnt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "rufen",
+        "Präsens": "ruft",
+        "Perfekt": "hat gerufen",
+        "Translation": "to call",
+        "Example": "Er ruft an."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "saufen",
+        "Präsens": "säuft",
+        "Perfekt": "hat gesoffen",
+        "Translation": "to guzzle; to tipple",
+        "Example": "Er säuft."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "saugen",
+        "Präsens": "saugt",
+        "Perfekt": "hat gesogen",
+        "Translation": "to suck; to vacuum",
+        "Example": "Der Staubsauger saugt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "schaffen",
+        "Präsens": "schafft",
+        "Perfekt": "hat geschaffen",
+        "Translation": "to create",
+        "Example": "Er schafft Kunst."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "scheiden",
+        "Präsens": "scheidet",
+        "Perfekt": "hat geschieden",
+        "Translation": "to separate",
+        "Example": "Er scheidet Müll."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "scheinen",
+        "Präsens": "scheint",
+        "Perfekt": "hat geschienen",
+        "Translation": "to shine; to seem",
+        "Example": "Die Sonne scheint."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "schelten",
+        "Präsens": "schilt",
+        "Perfekt": "hat gescholten",
+        "Translation": "to scold",
+        "Example": "Er schilt ihn."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "scheren",
+        "Präsens": "schert",
+        "Perfekt": "hat geschoren",
+        "Translation": "to shear",
+        "Example": "Er schert ein Schaf."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "schieben",
+        "Präsens": "schiebt",
+        "Perfekt": "hat geschoben",
+        "Translation": "to push",
+        "Example": "Er schiebt den Wagen."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "schießen",
+        "Präsens": "schießt",
+        "Perfekt": "hat geschossen",
+        "Translation": "to shoot",
+        "Example": "Er schießt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "schinden",
+        "Präsens": "schindet",
+        "Perfekt": "hat geschunden",
+        "Translation": "to overwork (someone)",
+        "Example": "Er schindet sich."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "schlafen",
+        "Präsens": "schläft",
+        "Perfekt": "hat geschlafen",
+        "Translation": "to sleep",
+        "Example": "Er schläft."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "schlagen",
+        "Präsens": "schlägt",
+        "Perfekt": "hat geschlagen",
+        "Translation": "to hit / strike",
+        "Example": "Er schlägt zu."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "schleichen",
+        "Präsens": "schleicht",
+        "Perfekt": "ist geschlichen",
+        "Translation": "to sneak",
+        "Example": "Er schleicht."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "schleifen",
+        "Präsens": "schleift",
+        "Perfekt": "hat geschliffen",
+        "Translation": "to grind",
+        "Example": "Er schleift Metall."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "schließen",
+        "Präsens": "schließt",
+        "Perfekt": "hat geschlossen",
+        "Translation": "to close",
+        "Example": "Er schließt die Tür."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "schlingen",
+        "Präsens": "schlingt",
+        "Perfekt": "hat geschlungen",
+        "Translation": "to loop; to gulp",
+        "Example": "Er schlingt das Essen."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "schmeißen",
+        "Präsens": "schmeißt",
+        "Perfekt": "hat geschmissen",
+        "Translation": "to throw / fling",
+        "Example": "Er schmeißt den Ball."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "schmelzen",
+        "Präsens": "schmilzt",
+        "Perfekt": "ist geschmolzen",
+        "Translation": "to melt",
+        "Example": "Das Eis schmilzt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "schneiden",
+        "Präsens": "schneidet",
+        "Perfekt": "hat geschnitten",
+        "Translation": "to cut",
+        "Example": "Er schneidet Brot."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "schreiben",
+        "Präsens": "schreibt",
+        "Perfekt": "hat geschrieben",
+        "Translation": "to write",
+        "Example": "Er schreibt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "schreien",
+        "Präsens": "schreit",
+        "Perfekt": "hat geschrien",
+        "Translation": "to scream / cry",
+        "Example": "Er schreit."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "schreiten",
+        "Präsens": "schreitet",
+        "Perfekt": "ist geschritten",
+        "Translation": "to stride / step",
+        "Example": "Er schreitet voran."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "schweigen",
+        "Präsens": "schweigt",
+        "Perfekt": "hat geschwiegen",
+        "Translation": "to be silent",
+        "Example": "Er schweigt."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "schwellen",
+        "Präsens": "schwillt",
+        "Perfekt": "ist geschwollen",
+        "Translation": "to swell",
+        "Example": "Der Arm schwillt an."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "schwimmen",
+        "Präsens": "schwimmt",
+        "Perfekt": "ist geschwommen",
+        "Translation": "to swim",
+        "Example": "Er schwimmt."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "schwinden",
+        "Präsens": "schwindet",
+        "Perfekt": "ist geschwunden",
+        "Translation": "to fade / disappear",
+        "Example": "Die Hoffnung schwindet."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "schwingen",
+        "Präsens": "schwingt",
+        "Perfekt": "hat geschwungen",
+        "Translation": "to swing; to wield",
+        "Example": "Er schwingt das Schwert."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "schwören",
+        "Präsens": "schwört",
+        "Perfekt": "hat geschworen",
+        "Translation": "to swear",
+        "Example": "Er schwört es."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "sehen",
+        "Präsens": "sieht",
+        "Perfekt": "hat gesehen",
+        "Translation": "to see",
+        "Example": "Er sieht dich."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "sein",
+        "Präsens": "ist",
+        "Perfekt": "ist gewesen",
+        "Translation": "to be",
+        "Example": "Er ist hier."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "senden",
+        "Präsens": "sendet",
+        "Perfekt": "hat gesandt",
+        "Translation": "to send",
+        "Example": "Er sendet eine E-Mail."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "singen",
+        "Präsens": "singt",
+        "Perfekt": "hat gesungen",
+        "Translation": "to sing",
+        "Example": "Er singt."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "sinken",
+        "Präsens": "sinkt",
+        "Perfekt": "ist gesunken",
+        "Translation": "to sink",
+        "Example": "Das Schiff sinkt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "sinnen",
+        "Präsens": "sinnt",
+        "Perfekt": "hat gesonnen",
+        "Translation": "to ponder",
+        "Example": "Er sinnt nach."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "sitzen",
+        "Präsens": "sitzt",
+        "Perfekt": "hat gesessen",
+        "Translation": "to sit",
+        "Example": "Er sitzt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "sollen",
+        "Präsens": "soll",
+        "Perfekt": "hat gesollt",
+        "Translation": "to ought to (should)",
+        "Example": "Er soll kommen."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "speien",
+        "Präsens": "speit",
+        "Perfekt": "hat gespien",
+        "Translation": "to spit",
+        "Example": "Er speit."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "spinnen",
+        "Präsens": "spinnt",
+        "Perfekt": "hat gesponnen",
+        "Translation": "to spin; to be crazy",
+        "Example": "Er spinnt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "sprechen",
+        "Präsens": "spricht",
+        "Perfekt": "hat gesprochen",
+        "Translation": "to speak",
+        "Example": "Er spricht."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "sprießen",
+        "Präsens": "sprießt",
+        "Perfekt": "ist gesprossen",
+        "Translation": "to sprout",
+        "Example": "Die Pflanze sprießt."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "springen",
+        "Präsens": "springt",
+        "Perfekt": "ist gesprungen",
+        "Translation": "to jump",
+        "Example": "Er springt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "stehen",
+        "Präsens": "steht",
+        "Perfekt": "hat gestanden",
+        "Translation": "to stand",
+        "Example": "Er steht."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "stehlen",
+        "Präsens": "stiehlt",
+        "Perfekt": "hat gestohlen",
+        "Translation": "to steal",
+        "Example": "Er stiehlt."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "steigen",
+        "Präsens": "steigt",
+        "Perfekt": "ist gestiegen",
+        "Translation": "to climb / mount",
+        "Example": "Er steigt ein."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "sterben",
+        "Präsens": "stirbt",
+        "Perfekt": "ist gestorben",
+        "Translation": "to die",
+        "Example": "Er stirbt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "stinken",
+        "Präsens": "stinkt",
+        "Perfekt": "hat gestunken",
+        "Translation": "to stink",
+        "Example": "Es stinkt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "stoßen",
+        "Präsens": "stößt",
+        "Perfekt": "hat gestoßen",
+        "Translation": "to bump",
+        "Example": "Er stößt dagegen."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "streichen",
+        "Präsens": "streicht",
+        "Perfekt": "hat gestrichen",
+        "Translation": "to cancel / delete",
+        "Example": "Er streicht das Wort."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "streiten",
+        "Präsens": "streitet",
+        "Perfekt": "hat gestritten",
+        "Translation": "to quarrel",
+        "Example": "Sie streiten."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "tragen",
+        "Präsens": "trägt",
+        "Perfekt": "hat getragen",
+        "Translation": "to carry; to wear",
+        "Example": "Er trägt eine Tasche."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "teilnehmen",
+        "Präsens": "nimmt teil",
+        "Perfekt": "hat teilgenommen",
+        "Translation": "to participate",
+        "Example": "Er nimmt teil."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "treffen",
+        "Präsens": "trifft",
+        "Perfekt": "hat getroffen",
+        "Translation": "to meet",
+        "Example": "Er trifft sie."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "treiben",
+        "Präsens": "treibt",
+        "Perfekt": "hat getrieben",
+        "Translation": "to drive / propel",
+        "Example": "Der Wind treibt das Boot."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "treten",
+        "Präsens": "tritt",
+        "Perfekt": "hat getreten",
+        "Translation": "to step / kick",
+        "Example": "Er tritt ein."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "trinken",
+        "Präsens": "trinkt",
+        "Perfekt": "hat getrunken",
+        "Translation": "to drink",
+        "Example": "Er trinkt Wasser."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "trügen",
+        "Präsens": "trügt",
+        "Perfekt": "hat getrogen",
+        "Translation": "to deceive",
+        "Example": "Der Schein trügt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "tun",
+        "Präsens": "tut",
+        "Perfekt": "hat getan",
+        "Translation": "to do",
+        "Example": "Er tut das."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "verderben",
+        "Präsens": "verdirbt",
+        "Perfekt": "ist verdorben",
+        "Translation": "to spoil",
+        "Example": "Das Essen verdirbt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "vergessen",
+        "Präsens": "vergisst",
+        "Perfekt": "hat vergessen",
+        "Translation": "to forget",
+        "Example": "Er vergisst den Termin."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "verlieren",
+        "Präsens": "verliert",
+        "Perfekt": "hat verloren",
+        "Translation": "to lose",
+        "Example": "Er verliert das Spiel."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "vergleichen",
+        "Präsens": "vergleicht",
+        "Perfekt": "hat verglichen",
+        "Translation": "to compare",
+        "Example": "Er vergleicht Preise."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "verzeihen",
+        "Präsens": "verzeiht",
+        "Perfekt": "hat verziehen",
+        "Translation": "to forgive",
+        "Example": "Er verzeiht dir."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "wachsen",
+        "Präsens": "wächst",
+        "Perfekt": "ist gewachsen",
+        "Translation": "to grow",
+        "Example": "Die Pflanze wächst."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "waschen",
+        "Präsens": "wäscht",
+        "Perfekt": "hat gewaschen",
+        "Translation": "to wash",
+        "Example": "Er wäscht die Hände."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "weichen",
+        "Präsens": "weicht",
+        "Perfekt": "ist gewichen",
+        "Translation": "to yield / give way",
+        "Example": "Er weicht zurück."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "weisen",
+        "Präsens": "weist",
+        "Perfekt": "hat gewiesen",
+        "Translation": "to indicate",
+        "Example": "Das Schild weist den Weg."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "wenden",
+        "Präsens": "wendet",
+        "Perfekt": "hat gewendet",
+        "Translation": "to turn",
+        "Example": "Er wendet das Blatt."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "werben",
+        "Präsens": "wirbt",
+        "Perfekt": "hat geworben",
+        "Translation": "to advertise",
+        "Example": "Er wirbt für die Firma."
+      }
+    },
+    {
+      "tags": ["sein"],
+      "values": {
+        "Infinitive": "werden",
+        "Präsens": "wird",
+        "Perfekt": "ist geworden",
+        "Translation": "to become",
+        "Example": "Er wird müde."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "werfen",
+        "Präsens": "wirft",
+        "Perfekt": "hat geworfen",
+        "Translation": "to throw",
+        "Example": "Er wirft den Ball."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "wiegen",
+        "Präsens": "wiegt",
+        "Perfekt": "hat gewogen",
+        "Translation": "to weigh; to cradle",
+        "Example": "Er wiegt das Kind."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "winden",
+        "Präsens": "windet",
+        "Perfekt": "hat gewunden",
+        "Translation": "to wind / twist",
+        "Example": "Er windet das Seil."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "wissen",
+        "Präsens": "weiß",
+        "Perfekt": "hat gewusst",
+        "Translation": "to know (a fact)",
+        "Example": "Er weiß es."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "wollen",
+        "Präsens": "will",
+        "Perfekt": "hat gewollt",
+        "Translation": "to want",
+        "Example": "Er will gehen."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "wringen",
+        "Präsens": "wringt",
+        "Perfekt": "hat gewrungen",
+        "Translation": "to wring",
+        "Example": "Er wringt das Tuch aus."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "ziehen",
+        "Präsens": "zieht",
+        "Perfekt": "hat gezogen",
+        "Translation": "to pull; to move",
+        "Example": "Er zieht die Tür."
+      }
+    },
+    {
+      "tags": ["haben"],
+      "values": {
+        "Infinitive": "zwingen",
+        "Präsens": "zwingt",
+        "Perfekt": "hat gezwungen",
+        "Translation": "to force",
+        "Example": "Er zwingt ihn."
+      }
+    }
+  ]
+}
